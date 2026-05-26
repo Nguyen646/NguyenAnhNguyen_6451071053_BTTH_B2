@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222651731201",
+    "project_id": "th-mobile-8e420",
+    "storage_bucket": "th-mobile-8e420.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222651731201:android:214e5bfd86eaf60bd19f00",
+        "android_client_info": {
+          "package_name": "com.example.th_b1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtavqrksbDqfss1FFOLtyZbAkIGJX8hho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
